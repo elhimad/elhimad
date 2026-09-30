@@ -1,53 +1,46 @@
-\<div align="center">
+<div align="center">
 
 # Hi, I'm Imad 👋
 
 ### Cloud & Platform Engineer · Kubernetes · Go · Open Source
 
-I enjoy building infrastructure software, Kubernetes operators, distributed systems\
-and developer tooling — especially when **Go + Kubernetes** are involved.
+I build infrastructure software, Kubernetes operators, distributed systems  
+and developer tooling — especially with **Go + Kubernetes**.
 
-\<br/>
+<br>
 
-\
-\
-\
-\
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-
-\</div>
+</div>
 
 ---
 
 ## 🧭 What I'm focused on
 
-```text
-Kubernetes      ████████████████████
-Go              ███████████████████░
-Cloud Native    ███████████████████░
-Open Source     ██████████████████░░
-Distributed Sys ████████████████░░░░
-```
-
 - 🐹 Building infrastructure components with **Go**
-- ☸️ Kubernetes operators, controllers and platform engineering
-- 🧩 Cloud-native architecture and distributed systems
-- 🔭 Exploring eBPF, observability and runtime infrastructure
-- 🌱 Contributing more actively to open source
+- ☸️ Kubernetes operators and controllers
+- 🏗️ Platform engineering
+- 🌐 Distributed systems and cloud-native architecture
+- 🔭 eBPF, observability and runtime infrastructure
+- 🌱 Open-source engineering
 
 ---
 
-## 🛠️ Tech
+## 🛠️ Tech Stack
 
 ### Core
 
 `Go` · `Kubernetes` · `Linux` · `Docker` · `Helm`
 
-### Platform & Cloud
+### Cloud & Platform
 
 `GCP` · `CI/CD` · `Ansible` · `Prometheus` · `Grafana`
 
-### Kubernetes ecosystem
+### Kubernetes Ecosystem
 
 `Cilium` · `Istio` · `Knative` · `NGINX Ingress` · `MetalLB` · `Vault`
 
@@ -55,83 +48,55 @@ Distributed Sys ████████████████░░░░
 
 ## 📊 GitHub Overview
 
-\<p align="center">
-&#x20; \<img
-&#x20;   width="100%"
-&#x20;   src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elhimad&theme=github](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elhimad\&theme=github)"
-&#x20;   alt="GitHub profile details"
-&#x20; />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img
-&#x20;   height="170"
-&#x20;   src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=elhimad&theme=github](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=elhimad\&theme=github)"
-&#x20;   alt="Repositories per language"
-&#x20; />
-&#x20; \<img
-&#x20;   height="170"
-&#x20;   src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elhimad&theme=github](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elhimad\&theme=github)"
-&#x20;   alt="Most committed languages"
-&#x20; />
-\</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elhimad&theme=github" width="100%" alt="GitHub Profile Details">
 
-\<p align="center">
-&#x20; \<img
-&#x20;   height="170"
-&#x20;   src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elhimad&theme=github](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elhimad\&theme=github)"
-&#x20;   alt="GitHub stats"
-&#x20; />
-&#x20; \<img
-&#x20;   height="170"
-&#x20;   src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=elhimad&theme=github&utcOffset=2](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=elhimad\&theme=github\&utcOffset=2)"
-&#x20;   alt="Productive time"
-&#x20; />
-\</p>
+<br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=elhimad&theme=github" height="165" alt="Repositories per Language">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elhimad&theme=github" height="165" alt="Most Commit Language">
+
+<br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elhimad&theme=github" height="165" alt="GitHub Stats">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=elhimad&theme=github&utcOffset=2" height="165" alt="Productive Time">
+
+</div>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://streak-stats.demolab.com?user=elhimad&theme=github-light&hide_border=true](https://streak-stats.demolab.com?user=elhimad\&theme=github-light\&hide_border=true)"
-&#x20;   alt="GitHub contribution streak"
-&#x20; />
-\</p>
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=elhimad&theme=github-light&hide_border=true" alt="GitHub Streak">
+
+</div>
+
 
 ---
 
-## 📈 Contribution Activity
-
-\<p align="center">
-
-
-
-\</p>
-
----
-
-## 🧠 Things I like building
+## 🧠 What I Like Building
 
 ```go
-type Interests struct {
-    Languages      []string
+type Engineer struct {
+    Language       string
     Infrastructure []string
-    CurrentFocus   []string
+    Focus          []string
 }
 
-var me = Interests{
-    Languages: []string{
-        "Go",
-    },
+var imad = Engineer{
+    Language: "Go",
+
     Infrastructure: []string{
         "Kubernetes",
+        "Linux",
         "Cloud Native",
         "Distributed Systems",
-        "Linux",
     },
-    CurrentFocus: []string{
+
+    Focus: []string{
         "Kubernetes Operators",
         "Platform Engineering",
         "Open Source",
@@ -142,12 +107,12 @@ var me = Interests{
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### `build → break → understand → rebuild better`
 
-\<br/>
+<br>
 
+![Profile Views](https://komarev.com/ghpvc/?username=elhimad&style=flat-square&label=Profile+Views)
 
-
-\</div>
+</div>
